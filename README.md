@@ -24,17 +24,3 @@ Experimento final sin menú:
 ```powershell
 java -cp out Main --experimento
 ```
-
-La opción 11 ejecuta las 54 pruebas. El CSV `docs/resultados.csv` se reemplaza al ejecutar un experimento. Cada algoritmo recibe una copia de los mismos datos para cada caso. Se usa semilla 42 y calentamiento previo de la JVM; se mide una ejecución por combinación, sin incluir generación, copia ni validación.
-
-## Métricas
-
-- Comparaciones: comparaciones entre claves (nombres), ignorando mayúsculas.
-- Intercambios: permutas entre dos posiciones distintas; no se cuentan auto-intercambios.
-- Escrituras: asignaciones a posiciones de la lista o arreglo auxiliar, incluyendo los desplazamientos y las dos escrituras de cada intercambio. Merge e Insertion no permutan directamente, por eso sus intercambios son cero.
-- Tiempo: milisegundos mediante `System.nanoTime()`.
-- Estado: OK si termina y queda ordenado; StackOverflowError si Quick Sort agota la pila (sus métricas son parciales, no equivalen a una ordenación completa).
-
-## Pendientes de entrega
-
-Completar matrículas, ejecutar las pruebas finales en el equipo que se documentará, elaborar gráficas y reporte PDF, y publicar el repositorio con commits propios de cada integrante.
